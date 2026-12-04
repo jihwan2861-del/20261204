@@ -1,0 +1,6 @@
+{
+  "name": "DEEP DRILL",
+  "description": "Three.js 기반 2.5D 사이드뷰 픽셀 셰이더 지하 굴착 게임 프로토타입",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
